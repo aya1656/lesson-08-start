@@ -7,7 +7,7 @@ function App() {
     <Routes>
       <Route path="/" element={<HomePage />} />
       {/* ★1 診断ごとにURLが変わるように、path を書き換える */}
-      <Route path="/play" element={<PlayPage />} />
+      <Route path="/play/:id" element={<PlayPage />} />
     </Routes>
   );
 }

@@ -134,5 +134,74 @@
         "description": "自分のペースで過ごして、しっかり元気を取り戻せるタイプです。好きなことに、落ち着いて向き合えます。"
       }
     ]
+  },
+   {
+    "id": "morning-night",
+    "title": "朝型夜型診断",
+    "category": "ライフスタイル",
+    "description": "この診断からあなたが「朝型か夜型か」が分かります。",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "休みの日どう過ごす？",
+        "choices": [
+          {
+            "id": "q1-1",
+            "text": "起きて出かける",
+            "scoreTo": "result-a"
+          },
+          {
+            "id": "q1-2",
+            "text": "二度寝して思う存分寝る",
+            "scoreTo": "result-b"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "次の日が休みの夜何をする？",
+        "choices": [
+          {
+            "id": "q2-1",
+            "text": "次の日の予定に備えて寝る",
+            "scoreTo": "result-b"
+          },
+          {
+            "id": "q2-2",
+            "text": "夜更かしして起きてる",
+            "scoreTo": "result-a"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "やらなければいけないこといつやる？？",
+        "choices": [
+          {
+            "id": "q3-1",
+            "text": "帰ってすぐ",
+            "scoreTo": "result-a"
+          },
+          {
+            "id": "q3-2",
+            "text": "夜中",
+            "scoreTo": "result-b"
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "result-a",
+        "title": "超朝型タイプ",
+        "description": "やるべきこと先にやる朝型タイプです。計画的な行動で困りごとが少ない。"
+      },
+      {
+        "id": "result-b",
+        "title": "超夜型タイプ",
+        "description": "全てを後回しにする夜型タイプ。夜更かしの次の日注意。"
+      }
+    ]
   }
+
 ]
